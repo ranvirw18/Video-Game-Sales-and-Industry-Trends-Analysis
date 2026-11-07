@@ -87,6 +87,6 @@ The dataset contains information about video games with over 100,000 copies sold
 
 ---
 
-## 👨‍💻 Author
+
 
 **Ranvir Wadhawan**
